@@ -5,7 +5,7 @@ const { ROLES } = require('../utils/constants');
  * Organization-scoped resources use the same org as req.user.organizationId.
  */
 const PERMISSIONS = {
-  'users:list': [ROLES.ADMIN],
+  'users:list': [ROLES.ADMIN, ROLES.MANAGER],
   'users:read': [ROLES.ADMIN],
   'users:create': [ROLES.ADMIN],
   'users:update': [ROLES.ADMIN],
