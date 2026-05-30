@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
+import PasswordInput from '../components/PasswordInput';
 import { ROLES } from '../utils/taskConstants';
 
 export default function RegisterPage() {
@@ -56,13 +57,13 @@ export default function RegisterPage() {
           </label>
           <label>
             Password
-            <input
-              type="password"
+            <PasswordInput
               name="password"
               value={form.password}
               onChange={handleChange}
               minLength={8}
               required
+              autoComplete="new-password"
             />
           </label>
           <label>
