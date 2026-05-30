@@ -1,2 +1,9 @@
-# taskflow-api
-Project Name: TaskFlow API  Description: A role-based team task management system that enables organizations to manage projects, assign tasks, track progress, and enforce workflow rules through secure JWT authentication, RBAC authorization, Redis caching, and Dockerized deployment.
+# TaskFlow API
+
+Role-based team task management backend. See **[backend/README.md](backend/README.md)** for setup, API docs, caching, and Docker instructions.
+
+```bash
+cd backend
+docker compose up --build
+# API: http://localhost:3000/api  |  Swagger: http://localhost:3000/api-docs
+```

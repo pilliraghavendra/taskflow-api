@@ -1,0 +1,9 @@
+module.exports = {
+  ROLES: {
+    ADMIN: 'ADMIN',
+    MANAGER: 'MANAGER',
+    MEMBER: 'MEMBER',
+  },
+  TASK_PRIORITIES: ['LOW', 'MEDIUM', 'HIGH'],
+  TASK_STATUSES: ['TODO', 'IN_PROGRESS', 'IN_REVIEW', 'DONE', 'BLOCKED'],
+};

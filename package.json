@@ -1,0 +1,10 @@
+{
+  "name": "taskflow-api-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix backend",
+    "start": "npm run start --prefix backend",
+    "test": "npm test --prefix backend",
+    "db:hash-passwords": "npm run db:hash-passwords --prefix backend"
+  }
+}
